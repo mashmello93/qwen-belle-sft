@@ -1,0 +1,21 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Downloaded datasets, model caches and generated experiment outputs
+data/
+hf_cache/
+outputs/
+.cache/
+*.part
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# This repository contains the Python implementation only
+*.ipynb
+.ipynb_checkpoints/

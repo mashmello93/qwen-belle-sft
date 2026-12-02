@@ -1,0 +1,20 @@
+# Environment verified on Windows x86_64 / Python 3.11 / NVIDIA RTX 3060 Laptop 6 GB.
+# CUDA 12.4 PyTorch wheels; an NVIDIA driver compatible with CUDA 12.4 is required.
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+# Training and inference dependencies.
+torch==2.6.0+cu124
+transformers==5.8.0
+peft==0.19.1
+accelerate==1.13.0
+bitsandbytes==0.49.2
+tqdm==4.67.3
+
+# Pin the core transitive dependencies used by the verified environment.
+numpy==2.4.3
+huggingface-hub==1.31.0
+tokenizers==0.22.2
+safetensors==0.7.0
+
+# JSONL is read with Python's standard library; datasets, trl, torchvision,
+# notebook and ipykernel are not needed to run this project's Python scripts.
